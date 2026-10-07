@@ -102,16 +102,16 @@
                             </h2>
                         </div>
                         <p class="intro-description" 
-                           data-en="I don't believe engineers are going away—this is a time to ship stronger code faster, tighten validation loops, and spend more depth on problems that actually matter." 
-                           data-ko="개발자가 사라진다고는 보지 않습니다. 고수준 코드를 더 빠르게 구현하고 검증 주기를 짧게 가져가며, 본질적인 문제에 더 깊이 들어갈 수 있는 시대라고 봅니다." 
-                           data-ja="エンジニアが消えるとは思いません。高水準のコードをより速く届け、検証のサイクルを細かく回し、本質的な課題により深く潜れる時代だと考えています。">
-                            エンジニアが消えるとは思いません。高水準のコードをより速く届け、検証のサイクルを細かく回し、本質的な課題により深く潜れる時代だと考えています。
+                           data-en="I don't think AI erases developers. It's an era where we ship higher-quality code faster—and focus more on problems that truly matter." 
+                           data-ko="AI로 개발자가 사라진다고 보지 않습니다. 더 빠르게 고수준 코드를 구현하고, 본질적 문제에 집중할 수 있는 시대라고 생각합니다." 
+                           data-ja="AIで開発者が消えるとは思いません。より速く高水準のコードを届け、本質的な課題により集中できる時代だと考えています。">
+                            AIで開発者が消えるとは思いません。より速く高水準のコードを届け、本質的な課題により集中できる時代だと考えています。
                         </p>
                         <p class="intro-description" 
-                           data-en="I lean on AI and other tools to speed up implementation, then invest the headroom in UI/UX experiments—efficient flows that still feel engaging. I prototype fast, learn from each cycle, and aim for services that stay meaningful." 
-                           data-ko="구현 속도는 AI를 포함한 도구로 올리고, 남는 에너지는 UI/UX 실험에 씁니다. 효율을 유지한 채 몰입을 설계하는 쪽을 좋아하며, 짧은 주기로 구현·검증하며 의미 있는 서비스를 만드는 엔지니어를 지향합니다." 
-                           data-ja="実装の速度はAIも含むツールで上げ、そのぶんUI/UXの試行に振り向けます。効率を保ちつつ没入感を設計するのが好きで、短いサイクルで形にして学び、意味の続くサービスを目指します。">
-                            実装の速度はAIも含むツールで上げ、そのぶんUI/UXの試行に振り向けます。効率を保ちつつ没入感を設計するのが好きで、短いサイクルで形にして学び、意味の続くサービスを目指します。
+                           data-en="In that shift, I refine UI/UX through steady tries—efficient yet engaging. I prototype fast, learn from experiments, and aim to ship services that stay meaningful." 
+                           data-ko="그 변화 속에서 다양한 시도로 UI/UX를 다듬고, 효율적이면서 몰입 있는 경험을 만들고 싶습니다. 아이디어를 빠르게 구현·실험하며, 의미 있는 서비스를 만드는 엔지니어를 지향합니다." 
+                           data-ja="その変化の中で試行錯誤しながらUI/UXを磨き、効率と没入が両立する体験をつくりたいです。アイデアを素早く形にして学び、意味の続くサービスを届けるエンジニアを目指します。">
+                            その変化の中で試行錯誤しながらUI/UXを磨き、効率と没入が両立する体験をつくりたいです。アイデアを素早く形にして学び、意味の続くサービスを届けるエンジニアを目指します。
                         </p>
                         <div class="intro-links">
                             <a href="#contact" class="contact-link">
@@ -255,7 +255,23 @@
                                 </p>
                             </div>
 
-                            <div class="timeline-item-content">
+                                                        <div class="timeline-item-content">
+                                <div class="timeline-item-title"
+                                     data-en="Database access security and password rotation"
+                                     data-ko="DB 접속 보안 및 비밀번호 자동 로테이션"
+                                     data-ja="DB接続セキュリティとパスワードの自動ローテーション">
+                                    DB 접속 보안 및 비밀번호 자동 로테이션
+                                </div>
+                                <div class="timeline-item-description">
+                                    <p data-en="While monitoring services with Grafana, I found bot access attempts in the logs every day, and that DB access was protected only by IP restriction. As remote work was being introduced, I redesigned access: an SSM-based bastion with IAM authentication so who connected and when is recorded, and DB passwords managed by AWS Secrets Manager with automatic rotation. I compared a proxy approach with hot reload and, together with the tech lead, chose hot reload after confirming that the gap during rotation stayed within about 3 seconds. I rolled it out first to a service not yet public, then to the running services."
+                                       data-ko="Grafana로 서비스를 모니터링하던 중 봇의 부정 접속 시도가 매일 로그에 남아 있고, DB 보호가 IP 제한뿐이라는 점을 확인했습니다. 마침 재택근무 도입 논의가 시작되어, SSM 기반 Bastion과 IAM 인증으로 누가 언제 접속했는지 기록하도록 바꾸고, DB 비밀번호는 AWS Secrets Manager로 관리해 자동 로테이션하도록 구성했습니다. 프록시 방식과 핫리로드 방식을 비교해, 로테이션 시 단절이 약 3초 이내임을 확인한 뒤 테크리드와 함께 핫리로드를 선택했습니다. 아직 공개 전인 서비스에서 먼저 적용하고, 문제가 없음을 확인한 뒤 가동 중인 서비스에 순서대로 전개했습니다."
+                                       data-ja="Grafanaでサービスを監視する中で、ボットによる不正アクセスの試行が毎日ログに残っていること、DBの保護がIP制限のみであることを確認しました。リモートワーク導入の議論が始まったのを機に、SSMベースの踏み台サーバーとIAM認証で「誰がいつ接続したか」を記録できる構成へ見直し、DBパスワードはAWS Secrets Managerで管理して自動ローテーションするようにしました。プロキシ方式とホットリロード方式を比較し、ローテーション時の空白が約3秒以内に収まることを確認したうえで、テックリードと相談してホットリロードを採用。まだ公開していないサービスから適用し、問題がないことを確認してから、稼働中のサービスへ順番に展開しました。">
+                                        Grafana로 서비스를 모니터링하던 중 봇의 부정 접속 시도가 매일 로그에 남아 있고, DB 보호가 IP 제한뿐이라는 점을 확인했습니다. 마침 재택근무 도입 논의가 시작되어, SSM 기반 Bastion과 IAM 인증으로 누가 언제 접속했는지 기록하도록 바꾸고, DB 비밀번호는 AWS Secrets Manager로 관리해 자동 로테이션하도록 구성했습니다. 프록시 방식과 핫리로드 방식을 비교해, 로테이션 시 단절이 약 3초 이내임을 확인한 뒤 테크리드와 함께 핫리로드를 선택했습니다. 아직 공개 전인 서비스에서 먼저 적용하고, 문제가 없음을 확인한 뒤 가동 중인 서비스에 순서대로 전개했습니다.
+                                    </p>
+                                </div>
+                            </div>
+
+<div class="timeline-item-content">
                                 <div class="timeline-item-title"
                                      data-en="Internal DX systems"
                                      data-ko="내부 업무 DX 시스템"
@@ -271,7 +287,23 @@
                                 </div>
                             </div>
 
-                            <div class="timeline-item-content">
+                                                        <div class="timeline-item-content">
+                                <div class="timeline-item-title"
+                                     data-en="Designing for each user"
+                                     data-ko="이용자별 설계 (스쿨버스 예약 · 기사용 관리 화면)"
+                                     data-ja="利用者ごとの設計（スクールバス予約・ドライバー向け管理画面）">
+                                    이용자별 설계 (스쿨버스 예약 · 기사용 관리 화면)
+                                </div>
+                                <div class="timeline-item-description">
+                                    <p data-en="Most customers are around 20 and use smartphones, so I rebuilt the school-bus reservation as a mobile-first web app that suggests the nearest stop via GPS or a map pin. The original request was only that it felt inconvenient, so I used the system myself as both a student and a driver persona to understand why. Phone inquiries about stops decreased, easing the front-desk workload. For drivers, who used to print a roster every day, I built an admin screen with adjustable text size and a shallow, intuitive menu, so the roster is now checked on their own phone or tablet."
+                                       data-ko="고객 다수가 20세 전후로 스마트폰을 중심으로 사용하기 때문에, 스쿨버스 예약을 모바일 웹 앱으로 개편하고 GPS·지도 핀으로 가장 가까운 정류장을 제안하도록 만들었습니다. 요구사항이 ‘불편하다’뿐이라, 학생과 기사 양쪽의 페르소나가 되어 직접 사용해 보며 왜 불편한지를 먼저 파악했습니다. 정류장 관련 전화 문의가 줄어 프런트 직원의 부담이 가벼워졌습니다. 매일 명단을 인쇄하던 기사님들을 위해 글자 크기 조절과 얕은 메뉴 구조를 갖춘 관리 화면을 만들어, 현재는 본인의 스마트폰·태블릿으로 명단을 확인합니다."
+                                       data-ja="顧客の多くは20歳前後でスマートフォン中心のため、スクールバス予約をモバイル向けWebアプリに刷新し、GPSや地図のピン指定で最寄りの停留所を提案するようにしました。要望は「不便」というだけだったため、学生とドライバーの両方のペルソナになって実際に使い、なぜそう感じるのかを先に突き詰めました。停留所に関する電話での問い合わせが減り、フロントスタッフの負担を軽減できました。毎日名簿を印刷していたドライバーの方々には、文字サイズ調整と浅いメニュー構成の管理画面を用意し、現在はご自身のスマートフォンやタブレットで名簿を確認できます。">
+                                        고객 다수가 20세 전후로 스마트폰을 중심으로 사용하기 때문에, 스쿨버스 예약을 모바일 웹 앱으로 개편하고 GPS·지도 핀으로 가장 가까운 정류장을 제안하도록 만들었습니다. 요구사항이 ‘불편하다’뿐이라, 학생과 기사 양쪽의 페르소나가 되어 직접 사용해 보며 왜 불편한지를 먼저 파악했습니다. 정류장 관련 전화 문의가 줄어 프런트 직원의 부담이 가벼워졌습니다. 매일 명단을 인쇄하던 기사님들을 위해 글자 크기 조절과 얕은 메뉴 구조를 갖춘 관리 화면을 만들어, 현재는 본인의 스마트폰·태블릿으로 명단을 확인합니다.
+                                    </p>
+                                </div>
+                            </div>
+
+<div class="timeline-item-content">
                                 <div class="timeline-item-title"
                                      data-en="End-to-end delivery"
                                      data-ko="기획·설계부터 인프라까지"
@@ -362,27 +394,43 @@
                                     앱 리팩토링
                                 </div>
                                 <div class="timeline-item-description">
-                                    <p data-en="The existing project had high technical standards but was difficult to maintain due to strong personal coding style. Over 6 months, I restructured RxSwift-based UIKit code into SwiftUI and Swift Concurrency, and introduced Clean Architecture to reduce structural dependencies by separating Data, Domain, and Presentation layers. Code readability has been greatly improved, making maintenance much easier."
-                                       data-ko="기존 프로젝트는 기술 수준은 높았으나 개인적인 스타일이 강해 유지보수가 어려웠습니다. 이에 6개월간 RxSwift 기반의 UIKit 코드를 SwiftUI와 Swift Concurrency로 재구성하고, Clean Architecture를 도입해 Data, Domain, Presentation 레이어로 구조적 의존성을 줄였습니다. 코드의 가독성이 크게 향상되어 유지보수가 용이해졌습니다."
-                                       data-ja="既存プロジェクトは技術レベルは高かったが、個人的なスタイルが強く保守が困難でした。そこで6ヶ月間RxSwiftベースのUIKitコードをSwiftUIとSwift Concurrencyに再構築し、Clean Architectureを導入してData、Domain、Presentationレイヤーで構造的依存関係を削減しました。コードの可読性が大幅に向上し、保守が容易になりました。">
-                                        기존 프로젝트는 기술 수준은 높았으나 개인적인 스타일이 강해 유지보수가 어려웠습니다. 이에 6개월간 RxSwift 기반의 UIKit 코드를 SwiftUI와 Swift Concurrency로 재구성하고, Clean Architecture를 도입해 Data, Domain, Presentation 레이어로 구조적 의존성을 줄였습니다. 코드의 가독성이 크게 향상되어 유지보수가 용이해졌습니다.
+                                    <p data-en="The iOS app had been without a dedicated owner for a long time, and its UIKit and RxSwift code was hard to maintain. Over about 6 months, I migrated it step by step, by feature and flow, to SwiftUI and Swift Concurrency, wrapping new SwiftUI screens so old and new code could coexist without interrupting the service. I introduced Clean Architecture (Data / Domain / Presentation) and organized types (for example, seven vehicle-type definitions across screens became one), which limited the impact of changes and made new requests easier to handle."
+                                       data-ko="iOS 앱은 담당자 부재 기간이 길어 UIKit·RxSwift 기반 코드의 유지보수가 어려운 상태였습니다. 약 6개월에 걸쳐 기능·플로우 단위로 SwiftUI와 Swift Concurrency로 단계적으로 이전했고, 새 SwiftUI 화면은 UIKit으로 감싸 신구 코드가 공존하도록 해 서비스를 멈추지 않고 진행했습니다. Clean Architecture(Data / Domain / Presentation)를 도입하고 타입을 정리(화면마다 있던 차량 종류 타입 7개를 1개로 통합)해 변경의 영향 범위를 줄였고, 새로운 요청에도 대응하기 쉬워졌습니다."
+                                       data-ja="iOSアプリは担当者の不在期間が長く、UIKitとRxSwiftで構成されたコードの保守が難しい状態でした。約6か月かけて、機能・フロー単位で段階的にSwiftUIとSwift Concurrencyへ移行し、新しいSwiftUIの画面はUIKitで包んで既存コードと共存させることで、サービスを止めずに進めました。Clean Architecture（Data／Domain／Presentation）を導入し、型の整理（画面ごとにあった車両種別の型7つを1つに統合）も行い、変更の影響範囲を限定して新しい要望にも対応しやすくしました。">
+                                        iOS 앱은 담당자 부재 기간이 길어 UIKit·RxSwift 기반 코드의 유지보수가 어려운 상태였습니다. 약 6개월에 걸쳐 기능·플로우 단위로 SwiftUI와 Swift Concurrency로 단계적으로 이전했고, 새 SwiftUI 화면은 UIKit으로 감싸 신구 코드가 공존하도록 해 서비스를 멈추지 않고 진행했습니다. Clean Architecture(Data / Domain / Presentation)를 도입하고 타입을 정리(화면마다 있던 차량 종류 타입 7개를 1개로 통합)해 변경의 영향 범위를 줄였고, 새로운 요청에도 대응하기 쉬워졌습니다.
                                     </p>
 
                                 </div>
                             </div>
 
-                            <div class="timeline-item-content">
-                                <div class="timeline-item-title" 
-                                     data-en="Design System Library Deployment" 
-                                     data-ko="디자인 시스템 라이브러리 배포" 
-                                     data-ja="デザインシステムライブラリ配布">
-                                    디자인 시스템 라이브러리 배포
+                                                        <div class="timeline-item-content">
+                                <div class="timeline-item-title"
+                                     data-en="Admin app with TCA"
+                                     data-ko="TCA 기반 관리자 앱"
+                                     data-ja="TCAによる管理者アプリ">
+                                    TCA 기반 관리자 앱
                                 </div>
                                 <div class="timeline-item-description">
-                                    <p data-en="Immediately after becoming a full-time employee, the company's app and web were completely redesigned. While creating all new components, I worked with designers to divide and define components, directly created and deployed an iOS design system library, and applied it to in-house products to enable rapid UI work."
-                                       data-ko="정규직 전환 직후, 앱과 웹의 리뉴얼이 결정되며 모든 UI 컴포넌트를 새롭게 설계해야 했습니다. 디자이너와 협업하여 컴포넌트를 정의하고, 공통 색상·폰트·UI 요소를 포함한 디자인 시스템을 구축했습니다. 해당 라이브러리를 사내 제품 전반에 적용하여 UI 개발 속도와 일관성을 크게 향상시켰습니다."
-                                       data-ja="正社員転換直後、アプリとウェブのリニューアルが決定され、すべてのUIコンポーネントを新しく設計する必要がありました。デザイナーと協働してコンポーネントを定義し、共通色・フォント・UI要素を含むデザインシステムを構築しました。該当ライブラリを社内製品全般に適用し、UI開発速度と一貫性を大幅に向上させました。">
-                                        정규직 전환 직후, 앱과 웹의 리뉴얼이 결정되며 모든 UI 컴포넌트를 새롭게 설계해야 했습니다. 디자이너와 협업하여 컴포넌트를 정의하고, 공통 색상·폰트·UI 요소를 포함한 디자인 시스템을 구축했습니다. 해당 라이브러리를 사내 제품 전반에 적용하여 UI 개발 속도와 일관성을 크게 향상시켰습니다.
+                                    <p data-en="Developed an internal iOS admin app (sales statistics, real-time orders, vehicle tracking) with The Composable Architecture (TCA). Because the library was still less common at the time, I adopted it first in a new internal app to limit risk to customers. Tests were written for the networking layer."
+                                       data-ko="TCA(The Composable Architecture)로 사내용 iOS 관리자 앱(매출 통계·실시간 오더·차량 추적)을 개발했습니다. 당시에는 아직 사용 사례가 많지 않은 라이브러리여서, 고객에게 영향이 없는 신규 사내 앱에서 먼저 도입해 위험을 낮췄습니다. 테스트 코드는 통신 레이어를 대상으로 작성했습니다."
+                                       data-ja="TCA（The Composable Architecture）を使い、社内向けiOS管理者アプリ（売上統計・リアルタイムオーダー・車両追跡）を開発しました。当時はまだ利用事例が多くないライブラリだったため、お客様に影響のない新規の社内アプリで先に採用してリスクを抑えました。テストコードは通信レイヤーを対象に作成しています。">
+                                        TCA(The Composable Architecture)로 사내용 iOS 관리자 앱(매출 통계·실시간 오더·차량 추적)을 개발했습니다. 당시에는 아직 사용 사례가 많지 않은 라이브러리여서, 고객에게 영향이 없는 신규 사내 앱에서 먼저 도입해 위험을 낮췄습니다. 테스트 코드는 통신 레이어를 대상으로 작성했습니다.
+                                    </p>
+                                </div>
+                            </div>
+
+<div class="timeline-item-content">
+                                <div class="timeline-item-title"
+                                     data-en="Design System and Shared Naming"
+                                     data-ko="디자인 시스템 구축과 명칭 통일"
+                                     data-ja="デザインシステムの構築と名称統一">
+                                    디자인 시스템 구축과 명칭 통일
+                                </div>
+                                <div class="timeline-item-description">
+                                    <p data-en="When the company renewed its apps, I worked with designers to define components, starting by unifying names: the same color code had been defined under several names, which made conversations with designers hard. I built a shared iOS design system library (colors, fonts, UI components) and applied it to two iOS apps. I also asked Android engineers to align on the same names, which helped when supporting each other&#x27;s implementations across platforms."
+                                       data-ko="회사의 앱 리뉴얼에 맞춰 디자이너와 컴포넌트를 함께 정의했고, 먼저 이름 통일부터 시작했습니다. 같은 색상 코드가 여러 이름으로 정의되어 있어 디자이너와 소통하기 어려웠기 때문입니다. 공통 색상·폰트·UI 컴포넌트를 담은 iOS 디자인 시스템 라이브러리를 구축해 iOS 앱 2종에 적용했고, Android 엔지니어에게도 같은 명칭을 맞춰 달라고 요청해 플랫폼을 넘나드는 협업도 수월해졌습니다."
+                                       data-ja="アプリのリニューアルに合わせてデザイナーとコンポーネントを定義し、まず名前の統一から始めました。同じ色コードが複数の名前で定義されており、デザイナーとの会話が難しかったためです。共通色・フォント・UI要素を含むiOSデザインシステムライブラリを構築し、iOSアプリ2つに適用しました。Androidエンジニアにも同じ名称に合わせてもらい、プラットフォームをまたいだ協業もしやすくなりました。">
+                                        회사의 앱 리뉴얼에 맞춰 디자이너와 컴포넌트를 함께 정의했고, 먼저 이름 통일부터 시작했습니다. 같은 색상 코드가 여러 이름으로 정의되어 있어 디자이너와 소통하기 어려웠기 때문입니다. 공통 색상·폰트·UI 컴포넌트를 담은 iOS 디자인 시스템 라이브러리를 구축해 iOS 앱 2종에 적용했고, Android 엔지니어에게도 같은 명칭을 맞춰 달라고 요청해 플랫폼을 넘나드는 협업도 수월해졌습니다.
                                     </p>
                                 </div>
                             </div>
@@ -395,10 +443,54 @@
                                     실시간 운송 매칭 기능 개발
                                 </div>
                                 <div class="timeline-item-description">
-                                    <p data-en="Unlike the existing general transport that required reservations several days in advance, I newly developed a same-day matching feature that allows checking nearby drivers and dispatching 3 hours before the same day. I put a lot of thought into UI/UX. How components were arranged and what phrases were used for guidance affected screen exit rates and payment conversion rates. I used Mixpanel and Firebase Analytics to analyze user responses and reflected numbers and actual feedback to optimize the UI/UX."
-                                       data-ko="예약 기반의 기존 운송 서비스에 더해, 당일 3시간 전 주변 기사 조회 및 배차 매칭이 가능한 실시간 운송 기능을 새롭게 개발했습니다. 사용자 이탈률과 결제 전환율에 큰 영향을 미치는 UI/UX 요소를 반복적으로 개선했으며, Mixpanel과 Firebase Analytics로 사용자 행동을 분석해 화면 구성과 문구를 지속적으로 최적화했습니다."
-                                       data-ja="予約ベースの既存配送サービスに加え、当日3時間前に周辺ドライバー検索と配車マッチングが可能なリアルタイム配送機能を新しく開発しました。ユーザー離脱率と決済転換率に大きな影響を与えるUI/UX要素を繰り返し改善し、MixpanelとFirebase Analyticsでユーザー行動を分析して画面構成とフレーズを継続的に最適化しました。">
-                                        예약 기반의 기존 운송 서비스에 더해, 당일 3시간 전 주변 기사 조회 및 배차 매칭이 가능한 실시간 운송 기능을 새롭게 개발했습니다. 사용자 이탈률과 결제 전환율에 큰 영향을 미치는 UI/UX 요소를 반복적으로 개선했으며, Mixpanel과 Firebase Analytics로 사용자 행동을 분석해 화면 구성과 문구를 지속적으로 최적화했습니다.
+                                    <p data-en="In addition to reservation-based transport, I developed the iOS side (design to implementation) of a same-day matching feature that shows nearby drivers on a map (Naver Map) and dispatches within 3 hours. After release, the overall payment conversion rate dropped; I hypothesized that the entry button stood out while the UX guidance was insufficient, measured events with Google Analytics, and repeated A/B tests on button presentation and UX until the rate returned to its pre-release level. On a service with roughly 10,000 monthly users, it was my first experience of working through hypothesis, A/B test, and data-driven discussion."
+                                       data-ko="예약 기반의 기존 운송 서비스에 더해, 당일 3시간 전 주변 기사를 지도(Naver Map)에 표시하고 배차 매칭할 수 있는 실시간 운송 기능의 iOS 앱 부분(설계~개발)을 담당했습니다. 출시 직후 서비스 전체의 결제 전환율이 떨어져, 진입 버튼은 눈에 띄는데 UX 안내가 부족했다는 가설을 세우고 Google Analytics로 이벤트를 측정하며 버튼 노출 방식과 UX를 A/B 테스트로 반복 개선해 출시 전 수준까지 되돌렸습니다. 월간 이용자 약 1만 명 규모의 서비스에서 가설 → A/B 테스트 → 수치 기반 논의를 처음 경험했습니다."
+                                       data-ja="予約ベースの既存配送サービスに加え、当日3時間前に周辺ドライバーを地図（Naver Map）に表示して配車マッチングできるリアルタイム配送機能の、iOSアプリ側（設計から開発）を担当しました。リリース直後にサービス全体の決済転換率が下がったため、入口ボタンは目立つがUXの案内が不足していたという仮説を立て、Google Analyticsでイベントを計測しながら、ボタンの見せ方とUXのA/Bテストを重ねてリリース前の水準まで戻しました。月間利用者約1万人規模のサービスで、仮説・A/Bテスト・数字をもとにした議論を初めて経験しました。">
+                                        예약 기반의 기존 운송 서비스에 더해, 당일 3시간 전 주변 기사를 지도(Naver Map)에 표시하고 배차 매칭할 수 있는 실시간 운송 기능의 iOS 앱 부분(설계~개발)을 담당했습니다. 출시 직후 서비스 전체의 결제 전환율이 떨어져, 진입 버튼은 눈에 띄는데 UX 안내가 부족했다는 가설을 세우고 Google Analytics로 이벤트를 측정하며 버튼 노출 방식과 UX를 A/B 테스트로 반복 개선해 출시 전 수준까지 되돌렸습니다. 월간 이용자 약 1만 명 규모의 서비스에서 가설 → A/B 테스트 → 수치 기반 논의를 처음 경험했습니다.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">
+                            <span>2021.10</span>
+                            <span>-</span>
+                            <span>2022.05</span>
+                        </div>
+                        <div class="timeline-content">
+                            <h3 data-en="Development Team Lead"
+                                data-ko="개발팀 리더"
+                                data-ja="開発チームリーダー">
+                                개발팀 리더
+                            </h3>
+                            <div class="company-header">
+                                <h4 data-en="Slash Makers Inc. (South Korea)"
+                                    data-ko="슬래시메이커스 주식회사 (한국)"
+                                    data-ja="Slash Makers株式会社（韓国）">
+                                    슬래시메이커스 주식회사 (한국)
+                                </h4>
+                            </div>
+                            <div class="company-description">
+                                <p data-en="A fintech startup. I joined from the founding stage and led development in a five-person team, from planning to release."
+                                   data-ko="핀테크 서비스 창업 프로젝트. 5인 팀에서 개발 리더로 기획부터 출시까지 주도했습니다."
+                                   data-ja="フィンテックサービスの創業プロジェクト。5名規模のチームで開発リーダーを務め、企画からリリースまでを主導しました。">
+                                    핀테크 서비스 창업 프로젝트. 5인 팀에서 개발 리더로 기획부터 출시까지 주도했습니다.
+                                </p>
+                            </div>
+
+                            <div class="timeline-item-content">
+                                <div class="timeline-item-title"
+                                     data-en="Cross-platform app and backend"
+                                     data-ko="크로스플랫폼 앱과 백엔드"
+                                     data-ja="クロスプラットフォームアプリとバックエンド">
+                                    크로스플랫폼 앱과 백엔드
+                                </div>
+                                <div class="timeline-item-description">
+                                    <p data-en="Built iOS/Android apps with React Native (Expo) and a React web app, and set up the backend on AWS AppSync (GraphQL, DynamoDB, S3). I selected the tech stack, designed the architecture, and raised the team&#x27;s skills through code reviews and pair programming. GraphQL also helped optimize server communication and the responsiveness of real-time data."
+                                       data-ko="React Native(Expo)로 iOS/Android 앱과 React 웹을 개발하고, AWS AppSync(GraphQL, DynamoDB, S3)로 백엔드를 구축했습니다. 기술 스택 선정과 아키텍처 설계를 맡았고, 코드 리뷰와 페어 프로그래밍으로 팀의 기술력 향상에 기여했습니다. GraphQL로 서버 간 통신을 최적화해 실시간 데이터의 응답성을 높였습니다."
+                                       data-ja="React Native（Expo）でiOS/Androidアプリ、ReactでWebアプリを開発し、AWS AppSync（GraphQL、DynamoDB、S3）でバックエンドを構築しました。技術スタックの選定とアーキテクチャ設計を担い、コードレビューとペアプログラミングでチームの技術力向上に取り組みました。GraphQLによりサーバー間通信を最適化し、リアルタイムデータの応答性を高めました。">
+                                        React Native(Expo)로 iOS/Android 앱과 React 웹을 개발하고, AWS AppSync(GraphQL, DynamoDB, S3)로 백엔드를 구축했습니다. 기술 스택 선정과 아키텍처 설계를 맡았고, 코드 리뷰와 페어 프로그래밍으로 팀의 기술력 향상에 기여했습니다. GraphQL로 서버 간 통신을 최적화해 실시간 데이터의 응답성을 높였습니다.
                                     </p>
                                 </div>
                             </div>
