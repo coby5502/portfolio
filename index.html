@@ -248,33 +248,16 @@
                             <div class="timeline-item-content">
                                 <span class="timeline-item-period" data-en="2026.01 – Present" data-ko="2026.01 – 현재" data-ja="2026.01 – 現在">2026.01 – 現在</span>
                                 <div class="timeline-item-title"
-                                     data-en="Building internal DX systems"
-                                     data-ko="사내 업무 DX 시스템 개발"
-                                     data-ja="社内業務DXシステムの開発">
-                                    社内業務DXシステムの開発
+                                     data-en="Internal DX and the school-bus and daycare services"
+                                     data-ko="사내 업무 DX와 스쿨버스·탁아 서비스"
+                                     data-ja="社内業務DXとスクールバス・託児サービス">
+                                    社内業務DXとスクールバス・託児サービス
                                 </div>
                                 <div class="timeline-item-description">
-                                    <p data-en="I am unifying CRM, school-bus operations, and license-renewal intake, previously scattered across paper, spreadsheets, Access, and outside SaaS, into one system. Using it myself as student and driver personas, I rebuilt school-bus booking as a mobile web app and built an admin screen for drivers (fewer phone inquiries about stops, no more paper rosters). I also proposed and built a real-time translation app for serving non-Japanese customers. Now I have linked the daycare and school-bus services, and shipped a single sign-on (OIDC) covering both plus &quot;Kamenavi&quot;, a six-language chatbot for everything from booking to inquiries, to production in about two months. I am also separating data by school (tenant) to roll the services out to other schools in the group."
-                                       data-ko="종이·스프레드시트·Access·외부 SaaS에 흩어져 있던 CRM, 스쿨버스 운행, 면허 갱신 접수 등의 업무를 하나의 시스템으로 통합하고 있습니다. 학생과 기사의 페르소나로 직접 사용해 보며 과제를 정리하고, 스쿨버스 예약 모바일 웹 개편과 기사용 관리 화면을 개발했습니다(정류장 전화 문의 감소, 종이 명단 폐지). 외국인 고객 응대를 위한 실시간 번역 앱도 직접 제안해 개발했습니다. 현재는 탁아와 스쿨버스를 연동하고, 두 서비스를 하나의 계정으로 쓰는 통합 로그인(OIDC)과 예약부터 문의까지 채팅으로 끝내는 6개 언어 챗봇 「카메나비」를 약 2개월 만에 프로덕션에 출시했습니다. 그룹 내 다른 학교로 넓히기 위한 테넌트 분리도 진행하고 있습니다."
-                                       data-ja="紙・スプレッドシート・Access・外部SaaSに分散していたCRM、スクールバス運行、免許更新受付などの業務を一つのシステムに統合しています。学生とドライバーのペルソナで実際に使って課題を整理し、スクールバス予約のモバイルWeb刷新やドライバー向け管理画面を開発（停留所の電話問い合わせが減り、紙の名簿も不要に）。外国人のお客様対応のリアルタイム翻訳アプリも自ら提案・開発しました。現在は託児とスクールバスを連携させ、両サービスを一つのアカウントで使える統合ログイン（OIDC）と、予約から問い合わせまでチャットで完結する6言語対応のチャットボット「カメナビ」を約2か月で本番リリース。グループ内の他校へ広げるためのテナント分離も進めています。">
-                                        紙・スプレッドシート・Access・外部SaaSに分散していたCRM、スクールバス運行、免許更新受付などの業務を一つのシステムに統合しています。学生とドライバーのペルソナで実際に使って課題を整理し、スクールバス予約のモバイルWeb刷新やドライバー向け管理画面を開発（停留所の電話問い合わせが減り、紙の名簿も不要に）。外国人のお客様対応のリアルタイム翻訳アプリも自ら提案・開発しました。現在は託児とスクールバスを連携させ、両サービスを一つのアカウントで使える統合ログイン（OIDC）と、予約から問い合わせまでチャットで完結する6言語対応のチャットボット「カメナビ」を約2か月で本番リリース。グループ内の他校へ広げるためのテナント分離も進めています。
-                                    </p>
-                                </div>
-                            </div>
-
-                            <div class="timeline-item-content">
-                                <span class="timeline-item-period" data-en="2026.11 – Present" data-ko="2026.11 – 현재" data-ja="2026.11 – 現在">2026.11 – 現在</span>
-                                <div class="timeline-item-title"
-                                     data-en="Automating UI/UX checks"
-                                     data-ko="UI/UX 점검 자동화"
-                                     data-ja="UI/UXチェックの自動化">
-                                    UI/UXチェックの自動化
-                                </div>
-                                <div class="timeline-item-description">
-                                    <p data-en="I review screens with Claude&#x27;s design extension to find accessibility issues such as error messages, multilingual text, and tap targets. I unified scattered UI into shared components and color tokens, and per-school (brand) visual breakage is now caught automatically in CI by Storybook screenshot comparison (Playwright), so design review no longer relies on human eyes alone."
-                                       data-ko="Claude 디자인 확장 기능으로 화면을 점검해 오류 표시·다국어 메시지·탭 영역 등 접근성 개선점을 찾아냅니다. 제각각이던 UI를 공통 컴포넌트와 컬러 토큰으로 통일하고, 학교(브랜드)별 화면 깨짐은 CI에서 Storybook 스크린샷 비교(Playwright)로 자동 검출되도록 해, 디자인 확인을 사람 눈에만 맡기지 않는 구조를 만들었습니다."
-                                       data-ja="Claudeのデザイン拡張機能で画面を点検し、エラー表示・多言語メッセージ・タップ領域などアクセシビリティの改善点を洗い出しています。ばらばらだったUIを共通コンポーネントとカラートークンに統一し、学校（ブランド）ごとの見た目の崩れはCI上のStorybookスクリーンショット比較（Playwright）で自動検出。デザインの確認を人の目だけに頼らない仕組みを作りました。">
-                                        Claudeのデザイン拡張機能で画面を点検し、エラー表示・多言語メッセージ・タップ領域などアクセシビリティの改善点を洗い出しています。ばらばらだったUIを共通コンポーネントとカラートークンに統一し、学校（ブランド）ごとの見た目の崩れはCI上のStorybookスクリーンショット比較（Playwright）で自動検出。デザインの確認を人の目だけに頼らない仕組みを作りました。
+                                    <p data-en="I am bringing CRM, license-renewal intake, and other work scattered across paper and spreadsheets into one system. Since most riders are students around 20, I rebuilt school-bus booking as a mobile web app, which cut phone inquiries about stops. I have since linked it with the daycare service and, in about two months, shipped a shared single sign-on (OIDC) and &quot;Kamenavi&quot;, a six-language chatbot."
+                                       data-ko="종이와 스프레드시트에 흩어져 있던 CRM·면허 갱신 접수 등의 업무를 하나의 시스템으로 통합하고 있습니다. 이용자 대부분이 20세 전후 학생이라 스쿨버스 예약을 모바일 웹으로 개편했고, 정류장 관련 전화 문의를 줄였습니다. 현재는 탁아와도 연동해, 두 서비스 공통 통합 로그인(OIDC)과 6개 언어 챗봇 「카메나비」를 약 2개월 만에 프로덕션에 출시했습니다."
+                                       data-ja="紙やスプレッドシートに分散していたCRM・免許更新受付などの業務を、一つのシステムに統合しています。利用者の多くが20歳前後の学生だったため、スクールバス予約をモバイルWebに刷新し、停留所に関する電話問い合わせを減らしました。現在は託児とも連携させ、両サービス共通の統合ログイン（OIDC）と6言語対応のチャットボット「カメナビ」を約2か月で本番リリースしました。">
+                                        紙やスプレッドシートに分散していたCRM・免許更新受付などの業務を、一つのシステムに統合しています。利用者の多くが20歳前後の学生だったため、スクールバス予約をモバイルWebに刷新し、停留所に関する電話問い合わせを減らしました。現在は託児とも連携させ、両サービス共通の統合ログイン（OIDC）と6言語対応のチャットボット「カメナビ」を約2か月で本番リリースしました。
                                     </p>
                                 </div>
                             </div>
@@ -288,10 +271,10 @@
                                     セキュリティ強化（インフラ・コード）
                                 </div>
                                 <div class="timeline-item-description">
-                                    <p data-en="This started when Grafana monitoring showed unauthorized access attempts. On the infrastructure side, I limited DB access to an SSM bastion with IAM authentication so every connection is logged, and set DB passwords to rotate automatically with Secrets Manager (under 3 seconds of disconnection). On the code side, I blocked access to other schools&#x27; data, added reCAPTCHA and login-attempt limits, Secure cookies, and TLS certificate verification, and updated vulnerable dependencies."
-                                       data-ko="Grafana 모니터링에서 부정 접속 시도를 발견한 것을 계기로 시작했습니다. 인프라 측면에서는 DB 접근 경로를 SSM 기반 Bastion과 IAM 인증으로 제한해 접속 이력을 남기고, DB 비밀번호는 Secrets Manager로 자동 로테이션(단절 3초 이내)되도록 했습니다. 코드 측면에서는 다른 학교 데이터 접근 차단, reCAPTCHA와 로그인 시도 제한, Secure Cookie, TLS 인증서 검증, 취약한 의존 패키지 업데이트를 진행했습니다."
-                                       data-ja="Grafanaの監視で不正アクセスの試行を見つけたことを機に着手しました。インフラ面では、DBへの経路をSSMの踏み台とIAM認証に限定して接続履歴を残し、DBパスワードはSecrets Managerで自動ローテーション（接続断は3秒以内）。コード面では、他校データへのアクセス拒否、reCAPTCHAとログイン試行制限、Secure Cookie、TLS証明書検証、脆弱性のある依存パッケージの更新を行いました。">
-                                        Grafanaの監視で不正アクセスの試行を見つけたことを機に着手しました。インフラ面では、DBへの経路をSSMの踏み台とIAM認証に限定して接続履歴を残し、DBパスワードはSecrets Managerで自動ローテーション（接続断は3秒以内）。コード面では、他校データへのアクセス拒否、reCAPTCHAとログイン試行制限、Secure Cookie、TLS証明書検証、脆弱性のある依存パッケージの更新を行いました。
+                                    <p data-en="After Grafana monitoring showed unauthorized access attempts every day, I limited DB access to SSM with IAM authentication and set passwords to rotate automatically with Secrets Manager. In the code, I am also blocking access to other schools&#x27; data, limiting login attempts, and updating vulnerable dependencies."
+                                       data-ko="Grafana 모니터링에서 부정 접속 시도가 매일 이어지는 것을 발견하고, DB 접근을 SSM과 IAM 인증으로 제한하는 한편 비밀번호도 Secrets Manager로 자동 로테이션되게 했습니다. 코드 측면에서도 다른 학교 데이터 접근 차단, 로그인 시도 제한, 취약한 의존 패키지 업데이트를 진행하고 있습니다."
+                                       data-ja="Grafanaの監視で不正アクセスの試行が毎日続いていることに気づき、DBへの経路をSSMとIAM認証に限定して、パスワードもSecrets Managerで自動ローテーションするようにしました。コード面でも、他校データへのアクセス拒否やログイン試行制限、脆弱な依存パッケージの更新を進めています。">
+                                        Grafanaの監視で不正アクセスの試行が毎日続いていることに気づき、DBへの経路をSSMとIAM認証に限定して、パスワードもSecrets Managerで自動ローテーションするようにしました。コード面でも、他校データへのアクセス拒否やログイン試行制限、脆弱な依存パッケージの更新を進めています。
                                     </p>
                                 </div>
                             </div>
@@ -299,20 +282,19 @@
                             <div class="timeline-item-content">
                                 <span class="timeline-item-period" data-en="2026.01 – Present" data-ko="2026.01 – 현재" data-ja="2026.01 – 現在">2026.01 – 現在</span>
                                 <div class="timeline-item-title"
-                                     data-en="AI-driven development, testing, and CI/CD"
-                                     data-ko="AI 활용 개발·테스트·CI/CD"
-                                     data-ja="AIを活用した開発・テスト・CI/CD">
-                                    AIを活用した開発・テスト・CI/CD
+                                     data-en="An AI-driven development workflow"
+                                     data-ko="AI를 활용한 개발 플로우"
+                                     data-ja="AIを活用した開発フロー">
+                                    AIを活用した開発フロー
                                 </div>
                                 <div class="timeline-item-description">
-                                    <p data-en="I leave implementation to Claude Code and spend my time on requirements, design, and review. GitHub Actions runs AI code review and automated tests on every PR, then deploys to AWS automatically after merge. For critical changes such as DB password rotation, I verified against a real database with 29 automated tests."
-                                       data-ko="구현은 Claude Code에 맡기고, 저는 요구사항 정리·설계·리뷰에 시간을 씁니다. GitHub Actions로 PR마다 AI 코드 리뷰와 자동 테스트를 돌리고, 머지 후에는 AWS로 자동 배포합니다. DB 비밀번호 로테이션처럼 중요한 변경은 실제 DB 검증과 29건의 자동 테스트로 품질을 확보했습니다."
-                                       data-ja="実装はClaude Codeに任せ、自分は要件整理・設計・レビューに時間を使っています。GitHub ActionsでPRごとにAIコードレビューと自動テストを実行し、マージ後はAWSへ自動デプロイ。DBパスワードのローテーションのような重要な変更は、実DBでの検証と29件の自動テストで品質を担保しました。">
-                                        実装はClaude Codeに任せ、自分は要件整理・設計・レビューに時間を使っています。GitHub ActionsでPRごとにAIコードレビューと自動テストを実行し、マージ後はAWSへ自動デプロイ。DBパスワードのローテーションのような重要な変更は、実DBでの検証と29件の自動テストで品質を担保しました。
+                                    <p data-en="I leave implementation to Claude Code and spend my time on design, review, and UI/UX checks with Claude&#x27;s design extension. Every PR runs AI code review, automated tests, and screenshot comparison on GitHub Actions, and merges deploy to AWS automatically."
+                                       data-ko="구현은 Claude Code에 맡기고, 저는 설계·리뷰와 Claude 디자인 확장 기능을 통한 UI/UX 점검에 시간을 씁니다. PR마다 AI 코드 리뷰·자동 테스트·화면 스크린샷 비교가 GitHub Actions에서 돌고, 머지 후에는 AWS로 자동 배포되는 구조를 갖췄습니다."
+                                       data-ja="実装はClaude Codeに任せ、自分は設計・レビューと、Claudeのデザイン拡張機能でのUI/UX点検に時間を使っています。PRごとにAIコードレビュー・自動テスト・画面のスクリーンショット比較がGitHub Actionsで走り、マージ後はAWSへ自動デプロイされる仕組みを整えました。">
+                                        実装はClaude Codeに任せ、自分は設計・レビューと、Claudeのデザイン拡張機能でのUI/UX点検に時間を使っています。PRごとにAIコードレビュー・自動テスト・画面のスクリーンショット比較がGitHub Actionsで走り、マージ後はAWSへ自動デプロイされる仕組みを整えました。
                                     </p>
                                 </div>
                             </div>
-
                         </div>
                     </div>
 
